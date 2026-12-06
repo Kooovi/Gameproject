@@ -12,8 +12,8 @@ que se quiere probar con una constructora real. Ver `README.md` y `docs/GUIA.md`
 
 ## Sobre el autor
 Estudiante de Dirección de Empresas (UCR), enfocado en finanzas y análisis de datos.
-Sabe Excel avanzado, VBA y Python básico; está aprendiendo, en este orden: SQL, Power BI,
-pandas, automatización con IA. Usa Linux Mint y se maneja en la terminal.
+Sabe Excel avanzado, VBA y Python básico; está aprendiendo, en este orden: Power BI, SQL,
+pandas e IA aplicada (inglés en paralelo). Usa Linux Mint y se maneja en la terminal.
 
 ## Cómo trabajar
 - Español, informal, directo y corto.
